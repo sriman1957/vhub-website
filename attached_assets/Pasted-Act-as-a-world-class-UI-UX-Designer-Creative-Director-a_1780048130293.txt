@@ -1,0 +1,264 @@
+Act as a world-class UI/UX Designer, Creative Director, and Senior Frontend Architect.
+
+Design a premium, modern, AI-powered corporate website landing page for V-HUB IT Consulting Services Private Limited.
+
+COMPANY TAGLINE:
+"Building Careers, Software & AI Solutions"
+
+ABOUT V-HUB:
+
+V-HUB is a technology-driven company providing:
+
+• IT Consulting Services
+• Custom Software Development
+• AI-Powered SaaS Solutions
+• Recruitment & Placement Services
+• Internship Programs
+• Technical Skill Development
+• Job-Oriented Training Programs
+• Corporate Training
+• Real-Time Project Development
+
+The website should position V-HUB as:
+
+"An AI-Powered Technology, Innovation, Learning and Career Development Ecosystem helping students, startups, professionals and enterprises succeed."
+
+DESIGN STYLE:
+
+Create a premium design inspired by:
+
+• OpenAI
+• Stripe
+• Vercel
+• Accenture
+• Infosys
+
+The website should look:
+
+• Modern
+• Enterprise-grade
+• Premium
+• AI-focused
+• Technology-driven
+• Startup-inspired
+• Clean
+• Professional
+• Trustworthy
+
+COLOR PALETTE:
+
+Primary:
+#0F172A (Deep Navy)
+
+Secondary:
+#2563EB (Electric Blue)
+
+Accent:
+Purple to Blue Gradient
+
+Background:
+White and Light Gray sections with Dark AI-themed hero section
+
+Typography:
+Modern, bold, clean and professional
+
+Include:
+• Glassmorphism
+• Smooth animations
+• Floating AI elements
+• Interactive cards
+• Gradient effects
+• Modern dashboard previews
+
+NAVIGATION MENU:
+
+Home
+About Us
+Services
+Internships
+Events & Hackathons
+AI Products
+Recruitment & Placements
+Training Programs
+Careers
+Contact Us
+
+HERO SECTION:
+
+Headline:
+
+BUILDING FUTURE TECH CAREERS &
+AI-POWERED DIGITAL SOLUTIONS
+
+Subheadline:
+
+Providing IT Consulting, Custom Software Development, AI-Powered SaaS Solutions, Internships, Technical Skill Development and Placement Opportunities.
+
+CTA BUTTONS:
+
+• Explore Services
+• Join Internship
+• Hire Talent
+• Contact Us
+
+RIGHT SIDE HERO VISUAL:
+
+Display a futuristic AI-powered dashboard showcasing:
+
+• Internship Management
+• Student Progress
+• Placement Analytics
+• Event Management
+• Learning Dashboard
+• Recruitment Statistics
+
+Add futuristic AI hologram graphics and technology illustrations.
+
+STATISTICS SECTION:
+
+Display professional counters:
+
+• 1200+ Students Trained
+• 500+ Internships Completed
+• 98% Placement Success
+• 250+ Corporate Clients
+• 750+ Projects Delivered
+• 35+ Events Conducted
+
+SERVICES SECTION:
+
+Create premium service cards for:
+
+1. IT Consulting Services
+   - Digital Transformation
+   - Cloud Consulting
+   - Architecture Design
+   - Process Automation
+
+2. Custom Software Development
+   - Web Applications
+   - Mobile Apps
+   - Enterprise Software
+   - CRM & ERP Systems
+
+3. AI-Powered SaaS Solutions
+   - AI Testing Platforms
+   - AI Automation
+   - Analytics Dashboards
+   - AI Assistants
+
+4. Recruitment & Placement Services
+   - Talent Acquisition
+   - Campus Hiring
+   - Placement Support
+
+5. Technical Skill Development
+   - MERN Stack
+   - Java Full Stack
+   - Python Full Stack
+   - AI & Machine Learning
+   - Data Science
+   - DevOps
+   - Software Testing
+
+6. Job-Oriented Training Programs
+   - Industry-focused learning
+   - Real-time projects
+   - Certifications
+   - Placement preparation
+
+INTERNSHIP SECTION:
+
+Title:
+
+"Kickstart Your Career with Real-World Experience"
+
+Display:
+
+• Live Projects
+• Industry Mentors
+• Certifications
+• Placement Assistance
+• Learning Paths
+• Student Dashboard Preview
+
+EVENTS SECTION:
+
+Title:
+
+"Learn. Compete. Innovate."
+
+Include:
+
+• Hackathons
+• Workshops
+• Webinars
+• Coding Challenges
+• Innovation Competitions
+
+Display upcoming AI Hackathon card with countdown timer.
+
+WHY V-HUB SECTION:
+
+Show feature cards:
+
+• Industry Experts
+• Real-Time Projects
+• AI-Powered Learning
+• Placement Support
+• Career Guidance
+• Innovation-Driven Ecosystem
+
+TESTIMONIAL SECTION:
+
+Modern testimonial cards featuring:
+
+• Students
+• Interns
+• Recruiters
+• Corporate Clients
+
+NEWSLETTER SECTION:
+
+Title:
+
+"Stay Updated with V-HUB"
+
+Include email subscription form with AI-themed graphics.
+
+FOOTER:
+
+Include:
+
+• Company Information
+• Services Links
+• Internship Links
+• Event Links
+• Careers
+• Contact Information
+• Social Media
+• Copyright
+
+DESIGN REQUIREMENTS:
+
+• Fully responsive
+• Desktop-first premium layout
+• Mobile optimized
+• Modern SaaS style
+• Pixel-perfect spacing
+• High-quality illustrations
+• Enterprise-level branding
+• Professional iconography
+• Premium card designs
+• Interactive hover effects
+• Smooth scrolling animations
+
+OUTPUT:
+
+Generate a complete high-fidelity landing page design mockup with modern UI components, premium SaaS visuals, AI-inspired graphics, dashboard previews, and enterprise-level branding suitable for a leading technology consulting, software development, internship, and career development company.
+
+
+build me a draft website by referencing the image and prompt
+I need a working prototype , show me final draft in a canvas do all tasks , don't ask for approval for each specific task only ask for major things
+
+a small thing take inspiration from apple websites .
